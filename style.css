@@ -1,0 +1,291 @@
+/* Import Poppins font for soft, friendly look */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    /* Soft, non-glaring colors */
+    --primary-color: #f0bb81; /* Soft Sky Blue */
+    --secondary-color: #f9ecd9; /* Creamy White/Beige */
+    --accent-color: #8f5d43; /* Soft Coral */
+    --text-color: #141313;
+    --shadow-light: rgba(186, 221, 238, 0.4);
+    --hover-color: #2f1a01;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+/* --- Header Section --- */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.header h1 {
+    font-weight: 700;
+    font-size: 2.2rem;
+    color: var(--text-color);
+    margin-left: 10px;
+}
+
+.logo-icon {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    /* Simple spin animation for the logo */
+    animation: pulse 2s infinite alternate; 
+}
+
+/* --- Main Content --- */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* --- Upload Section --- */
+.upload-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.upload-area {
+    border: 3px dashed var(--primary-color);
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    cursor: pointer;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+
+.upload-area:hover {
+    background-color: #f0f8ff;
+    border-color: var(--accent-color);
+}
+
+.upload-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px var(--shadow-light);
+}
+
+.upload-button:hover {
+    background-color: var(--hover-color);
+    transform: translateY(-2px);
+}
+
+.upload-button i {
+    margin-right: 10px;
+}
+
+/* Image Preview Styling */
+.image-preview {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 15px;
+}
+
+.image-preview img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid var(--accent-color);
+    transition: transform 0.3s ease;
+}
+
+.image-preview img:hover {
+    transform: scale(1.05);
+}
+
+/* --- Result Section --- */
+.cta-button {
+    width: 100%;
+    padding: 18px 0;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 8px 15px rgba(174, 61, 0, 0.6);
+    margin-bottom: 30px;
+    /* Animation: Subtle pulsating effect */
+    animation: cta-pulse 1.5s infinite;
+}
+
+.cta-button:hover {
+    background-color: #4e3002; 
+    box-shadow: 0 10px 20px rgba(114, 40, 1, 0.8);
+    animation: none;
+}
+
+.cta-button i {
+    margin-right: 10px;
+}
+
+.style-result {
+    min-height: 250px;
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px var(--shadow-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.initial-message i {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.outfit-card {
+    border: 2px solid var(--accent-color);
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 15px;
+    background-color: var(--secondary-color);
+    /* Fade-in animation for results */
+    animation: fadeIn 1s ease-out; 
+}
+
+.outfit-card h3 {
+    color: var(--accent-color);
+    margin-bottom: 10px;
+}
+
+.outfit-images {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.outfit-images img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 2px 5px rgba(219, 0, 0, 0.2);
+}
+
+/* --- Footer --- */
+.footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+    border-top: 1px dashed var(--primary-color);
+    font-size: 0.8rem;
+    color: #3f3c3c;
+}
+
+/* --- Animations --- */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.1); }
+}
+
+@keyframes cta-pulse {
+    0% { box-shadow: 0 8px 15px rgba(47, 0, 0, 0.6); }
+    50% { box-shadow: 0 12px 20px rgba(119, 56, 24, 0.8); }
+    100% { box-shadow: 0 8px 15px rgba(255, 192, 159, 0.6); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Responsiveness: Mobile First --- */
+@media (min-width: 768px) {
+    .header h1 {
+        font-size: 2.8rem;
+    }
+
+    .main-content {
+        flex-direction: row; /* Layout side-by-side on desktop */
+        justify-content: space-between;
+    }
+
+    .upload-section, .result-section {
+        width: 48%; /* Giving both sections equal space */
+    }
+
+    .cta-button {
+        padding: 20px 0;
+        font-size: 1.2rem;
+    }
+
+    .style-result {
+        min-height: 350px;
+    }
+
+    .upload-area {
+        min-height: 350px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+
+@media (min-width: 1024px) {
+    .header h1 {
+        font-size: 3rem;
+    }
+}
+
+/* Tambahkan atau pastikan ini ada di style.css Anda */
+
+.recommendation-section {
+    text-align: left;
+    padding: 15px 0;
+}
+
+.recommendation-section h4 {
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 1rem;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.recommendation-section h4 i {
+    color: var(--primary-color); /* Soft Sky Blue */
+    margin-right: 8px;
+}

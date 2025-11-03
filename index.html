@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pick Your Style - Daily Outfit Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/your-font-awesome-kit-code.js" crossorigin="anonymous"></script>
+    </head>
+<body>
+    <div class="container">
+        <header class="header">
+            <i class="fas fa-tshirt logo-icon"></i>
+            <h1>Pick Your Style</h1>
+        </header>
+
+        <main class="main-content">
+            <section class="upload-section">
+                <h2>Wardrobe Snapshot 📸</h2>
+                <p>Upload a photo of your clothes (e.g., your closet section or flat lay) and let our AI suggest the best outfit for today's vibe.</p>
+                <div class="upload-area" id="uploadArea">
+                    <input type="file" id="clothImage" accept="image/*" multiple hidden>
+                    <label for="clothImage" class="upload-button">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <span id="uploadText">Tap to Upload Clothing Images</span>
+                    </label>
+                    <div id="imagePreview" class="image-preview">
+                        </div>
+                </div>
+            </section>
+            
+            <section class="result-section">
+                <button id="styleButton" class="cta-button">
+                    <i class="fas fa-magic"></i> MY STYLE FOR TODAY
+                </button>
+
+                <div class="style-result" id="styleResult">
+                    <div class="initial-message">
+                        <i class="fas fa-sparkles"></i>
+                        <p>Your perfect daily outfit will appear here after clicking the button.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer class="footer">
+            <p>&copy; 2025 made by Carenza</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
